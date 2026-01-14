@@ -18,7 +18,7 @@ import io
 import base64
 from PIL import Image
 from enum import Enum
-from emergentintegrations.llm.chat import LlmChat, UserMessage
+# from emergentintegrations.llm.chat import LlmChat, UserMessage
 import asyncio
 from email_service import email_service
 import aiofiles
